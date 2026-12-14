@@ -4,11 +4,12 @@ Repositorio con las prácticas y boletines resueltos de la asignatura **Programa
 
 ## Estructura del repositorio
 
- Carpeta | Contenido | Conceptos clave 
-`basico01/` | Boletín 1 | Tipos de datos, entrada/salida estándar, operadores y expresiones en C. 
-`estructuras_control02/` | Boletín 2 | Condicionales (`if`, `switch`), bucles (`for`, `while`, `do-while`) y control de flujo. 
-`funcions_arquivos03/` | Boletín 3 | Modularización con funciones, paso de parámetros y lectura/escritura de ficheros de texto y binarios. 
-`punteiros_e_TAD04/` | Boletín 4 | Punteros, gestión explícita de memoria dinámica (`calloc`/`free`), tipos abstractos de datos (`struct`) y compilación de bibliotecas estáticas con CMake. 
+| Carpeta | Contenido | Conceptos clave |
+| :--- | :--- | :--- |
+| `basico01/` | Boletín 1 | Tipos de datos, entrada/salida estándar, operadores y expresiones en C. |
+| `estructuras_control02/` | Boletín 2 | Condicionales (`if`, `switch`), bucles (`for`, `while`, `do-while`) y control de flujo. |
+| `funcions_arquivos03/` | Boletín 3 | Modularización con funciones, paso de parámetros y lectura/escritura de ficheros de texto y binarios. |
+| `punteiros_e_TAD04/` | Boletín 4 | Punteros, gestión explícita de memoria dinámica (`calloc`/`free`), tipos abstractos de datos (`struct`) y compilación de bibliotecas estáticas con CMake. |
 
 ## Proyecto destacado: Biblioteca meteorológica
 
