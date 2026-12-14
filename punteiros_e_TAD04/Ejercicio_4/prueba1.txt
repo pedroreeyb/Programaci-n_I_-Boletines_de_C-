@@ -1,0 +1,4 @@
+Primera línea del archivo con extensión.
+Programación I - Práctica de punteros, estructuras y argumentos por línea de comandos.
+Si lees esto por consola, tu función abre y muestra el fichero correctamente.
+Fin del archivo prueba.txt.

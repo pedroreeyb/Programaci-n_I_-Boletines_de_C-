@@ -1,0 +1,4 @@
+Línea después de un salto inicial.
+
+Otra línea con espacios en blanco:    
+Última línea sin salto al final
